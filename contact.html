@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit — Växthus</title>
+  <meta name="description" content="Visit the Växthus nursery in Möllevången, Malmö." />
+  <link rel="canonical" href="https://temidayoxyz.github.io/vaxthus/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Visit</p>
+        <h1>Come and choose<br />in person</h1>
+        <p class="lede">The nursery is open six days a week, and the coffee is free while you look. Bring a photo of your windowsill — we will bring the light meter.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info rv">
+            <dl>
+              <div class="row">
+                <dt>Nursery</dt>
+                <dd>Bergsgatan 32<br />214 22 Malmö<br />Sweden</dd>
+              </div>
+              <div class="row">
+                <dt>Hours</dt>
+                <dd>Tue–Sat 10:00–18:00<br />Sun 11:00–16:00<br />Closed Mondays</dd>
+              </div>
+              <div class="row">
+                <dt>Email</dt>
+                <dd><a href="mailto:hej@vaxthus-malmo.se">hej@vaxthus-malmo.se</a></dd>
+              </div>
+              <div class="row">
+                <dt>Rescue bench</dt>
+                <dd>Free, always<br />Bring any Växthus plant</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form rv" id="contactForm" aria-label="Contact form">
+            <div>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" required autocomplete="email" />
+            </div>
+            <div>
+              <label for="cf-type">Topic</label>
+              <select id="cf-type">
+                <option value="plant">Which plant for my home?</option>
+                <option value="rescue">Rescue a plant</option>
+                <option value="workshop">Group visit</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" placeholder="Describe your light, your habits, and your ambitions." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid" style="justify-self:start">Send message</button>
+            <p class="form-note">We reply within one working day.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>

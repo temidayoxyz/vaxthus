@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F1F4EA"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#4E7A44"/>
+
+  <path d="M600 80 C600 80, 300 260, 300 420 C300 530, 420 570, 600 570 C780 570, 900 530, 900 420 C900 260, 600 80, 600 80Z" fill="#4E7A44"/>
+  <line x1="600" y1="80" x2="600" y2="570" stroke="#F1F4EA" stroke-width="3"/>
+  <path d="M540 180 L600 240 L660 180 M540 470 L600 410 L660 470" stroke="#F1F4EA" stroke-width="3" fill="none"/>
+
+  <text x="600" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="110" fill="#24301F">Växthus</text>
+  <text x="600" y="395" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#C89B3C" letter-spacing="10">PLANT NURSERY — MALMÖ</text>
+
+  <text x="600" y="480" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#4F5E48">Plants that stay alive.</text>
+  <text x="600" y="525" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#8A977F" letter-spacing="3">SINCE 2010 · 60+ PLANTS · FREE RESCUE BENCH</text>
+</svg>
