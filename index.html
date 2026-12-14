@@ -16,22 +16,33 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Nunito+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="page-home">
   <header class="site-header" id="siteHeader"></header>
 
   <main>
     <!-- 01 Hero -->
-    <section class="hero">
-      <div class="hero-media">
-        <img src="/img/hero-greenhouse.jpg" alt="A vibrant greenhouse filled with diverse plants" width="1400" height="933" />
-      </div>
-      <div class="hero-copy container">
-        
-        <h1>Plants that <em>stay alive</em></h1>
-        <p class="lede">Plant nursery, Möllevången, Malmö, Est. 2010. Växthus grows indoor plants the slow way — acclimatised to apartments, not just greenhouses. We tell you honestly which plants will work in your light, and we stand behind the advice.</p>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="./plants.html">The plants</a>
-          <a class="btn btn-ghost" href="#care">Care, honestly</a>
+    <section class="hero hero--greenhouse">
+      <div class="container gh-grid">
+        <div class="hero-copy gh-copy">
+          <h1>Plants that <em>stay alive</em></h1>
+          <p class="lede">Plant nursery, Möllevången, Malmö, Est. 2010. Växthus grows indoor plants the slow way — acclimatised to apartments, not just greenhouses. We tell you honestly which plants will work in your light, and we stand behind the advice.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="./plants.html">The plants</a>
+            <a class="btn btn-ghost" href="#care">Care, honestly</a>
+          </div>
+        </div>
+        <div class="gh-tiles" aria-label="Plants on the benches">
+          <figure class="gh-tile gh-tile-tall">
+            <img src="/img/hero-greenhouse.jpg" alt="A vibrant greenhouse filled with diverse plants" width="1400" height="933" />
+          </figure>
+          <a class="gh-tile gh-tile-small" href="./plants.html">
+            <img src="/img/aloe.jpg" alt="Close-up of an Aloe Vera plant in a ceramic pot with light" loading="lazy" width="1200" height="1799" />
+            <span class="gh-tile-cap"><span>Aloe</span><span>SEK 129</span></span>
+          </a>
+          <a class="gh-tile gh-tile-small gh-tile-offset" href="./plants.html">
+            <img src="/img/succulent.jpg" alt="Close-up of a succulent plant in a white pot on a windowsill" loading="lazy" width="1200" height="800" />
+            <span class="gh-tile-cap"><span>Succulent mix</span><span>SEK 89</span></span>
+          </a>
         </div>
       </div>
     </section>

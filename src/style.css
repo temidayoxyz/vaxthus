@@ -938,3 +938,63 @@ ul { list-style: none; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
 .form-note { font-size: 0.78rem; color: var(--ink-mute); }
+
+/* Homepage hero — greenhouse grid: headline on mist, asymmetric 3-tile plant grid (028) */
+body.page-home .hero--greenhouse {
+  min-height: 0;
+  display: block;
+  align-items: initial;
+  background: var(--mist);
+  padding-top: clamp(6.5rem, 9vw, 8.5rem);
+  padding-bottom: clamp(3.5rem, 7vw, 5.5rem);
+  overflow: visible;
+}
+body.page-home .hero--greenhouse::after { display: none; }
+body.page-home .hero--greenhouse .gh-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+body.page-home .hero--greenhouse .gh-copy { padding-bottom: 0; padding-top: clamp(0.5rem, 2vw, 1.5rem); }
+body.page-home .hero--greenhouse .gh-copy h1 { color: var(--ink); max-width: 12ch; }
+body.page-home .hero--greenhouse .gh-copy h1 em { color: var(--leaf-deep); }
+body.page-home .hero--greenhouse .gh-copy .lede { color: var(--ink-soft); max-width: 48ch; }
+body.page-home .hero--greenhouse .btn { min-height: 44px; }
+body.page-home .hero--greenhouse .btn-ghost { border-color: var(--ink-soft); color: var(--ink); }
+body.page-home .hero--greenhouse .btn-ghost:hover { border-color: var(--leaf-deep); background: var(--leaf-deep); color: var(--mist); }
+body.page-home .hero--greenhouse .gh-tiles {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 1rem;
+  align-items: start;
+}
+body.page-home .hero--greenhouse .gh-tile { background: var(--surface); }
+body.page-home .hero--greenhouse .gh-tile-tall { grid-row: span 2; height: 472px; margin: 0; }
+body.page-home .hero--greenhouse .gh-tile-tall img { width: 100%; height: 100%; object-fit: cover; filter: none; }
+body.page-home .hero--greenhouse .gh-tile-small { display: block; }
+body.page-home .hero--greenhouse .gh-tile-small:hover { background: var(--mist-deep); }
+body.page-home .hero--greenhouse .gh-tile-small img { width: 100%; height: 172px; object-fit: cover; filter: none; }
+body.page-home .hero--greenhouse .gh-tile-offset { margin-top: 1.5rem; }
+body.page-home .hero--greenhouse .gh-tile-cap {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+body.page-home .hero--greenhouse .gh-tile-cap span:last-child { color: var(--ink-soft); font-weight: 500; white-space: nowrap; }
+@media (max-width: 860px) {
+  body.page-home .hero--greenhouse .gh-grid { grid-template-columns: 1fr; }
+  body.page-home .hero--greenhouse .gh-copy { padding-top: 0; }
+  body.page-home .hero--greenhouse .gh-tile-tall { grid-row: auto; grid-column: 1 / -1; height: 260px; }
+  body.page-home .hero--greenhouse .gh-tile-small img { height: 150px; }
+  body.page-home .hero--greenhouse .gh-tile-offset { margin-top: 0; }
+}
+@media (max-width: 520px) {
+  body.page-home .hero--greenhouse .gh-tiles { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  body.page-home .hero--greenhouse .gh-tile-small img { height: 120px; }
+  body.page-home .hero--greenhouse .gh-tile-cap { flex-direction: column; gap: 0.15rem; padding: 0.6rem 0.7rem; font-size: 0.85rem; }
+}
