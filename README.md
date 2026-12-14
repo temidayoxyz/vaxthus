@@ -9,8 +9,8 @@ Växthus is a fictional plant nursery in Möllevången, Malmö, growing indoor p
 ## Design Direction
 
 - **Visual style**: Fresh botanical — light mist, leaf green, gold
-- **Typography**: Newsreader (light serif) + Inter (body)
-- **Palette**: Mist `#F1F4EA`, Leaf `#4E7A44`, Gold `#C89B3C`
+- **Typography**: Newsreader (light serif) + Nunito Sans (body)
+- **Palette**: Mist `#F1F4EA`, Leaf `#49713F`, Gold `#C89B3C`
 - **Imagery**: Photography-led — greenhouses, plants, potting (Pexels, stored locally)
 - **Motion**: Scroll reveals, hover lifts
 - **Architecture**: Multi-page — home (8 sections), plants, care, contact

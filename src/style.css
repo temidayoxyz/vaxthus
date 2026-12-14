@@ -4,8 +4,8 @@
   --surface: #F7F9F2;
   --ink: #24301F;
   --ink-soft: #4F5E48;
-  --ink-mute: #8A977F;
-  --leaf: #4E7A44;
+  --ink-mute: #656F5D;
+  --leaf: #49713F;
   --leaf-hover: #416639;
   --leaf-deep: #35512E;
   --gold: #C89B3C;
@@ -68,14 +68,6 @@ ul { list-style: none; }
   margin: 0 auto;
   padding-left: var(--pad);
   padding-right: var(--pad);
-}
-
-.kicker {
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.24em;
-  color: var(--gold);
-  margin-bottom: 1rem;
 }
 
 .lede {
@@ -272,8 +264,6 @@ ul { list-style: none; }
   padding-bottom: clamp(3rem, 7vw, 5.5rem);
 }
 
-.hero-copy .kicker { color: #E5CE8A; }
-
 .hero-copy h1 {
   font-family: var(--serif);
   font-weight: 300;
@@ -424,7 +414,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.14em;
-  color: var(--gold);
+  color: #856728;
   margin-bottom: 0.35rem;
 }
 
@@ -456,8 +446,6 @@ ul { list-style: none; }
   text-align: center;
 }
 
-.care-kicker { color: #E5CE8A; }
-
 .care-inner blockquote {
   font-family: var(--serif);
   font-style: italic;
@@ -472,7 +460,7 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: rgba(241, 244, 234, 0.85);
+  color: var(--mist);
 }
 
 /* ── Potting ── */
@@ -593,8 +581,6 @@ ul { list-style: none; }
   padding-bottom: clamp(4rem, 8vw, 7rem);
 }
 
-.band-copy .kicker { color: #E5CE8A; }
-
 .band-copy h2 {
   font-family: var(--serif);
   font-weight: 300;
@@ -617,8 +603,6 @@ ul { list-style: none; }
   margin: 0 auto;
   text-align: center;
 }
-
-.section-leaf .care-kicker { color: #E5CE8A; }
 
 .cta-panel h2 {
   font-family: var(--serif);
@@ -663,7 +647,7 @@ ul { list-style: none; }
 
 .footer-desc {
   font-size: 0.85rem;
-  color: #A9BE9E;
+  color: #AFC3A5;
   line-height: 1.6;
   margin: 0.8rem 0 0;
   max-width: 30ch;
@@ -673,7 +657,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.16em;
-  color: #A9BE9E;
+  color: #AFC3A5;
   margin-bottom: 1.1rem;
 }
 
@@ -710,7 +694,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #8FA983;
+  color: #B1C3A8;
 }
 
 .gh-link {
@@ -718,7 +702,7 @@ ul { list-style: none; }
   align-items: center;
   gap: 0.4rem;
   font-size: 0.75rem;
-  color: #A9BE9E;
+  color: #AFC3A5;
   transition: color 0.2s;
 }
 
@@ -782,7 +766,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.14em;
-  color: var(--gold);
+  color: #856728;
   margin-bottom: 0.3rem;
 }
 
